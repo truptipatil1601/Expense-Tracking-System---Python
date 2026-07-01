@@ -1,0 +1,18 @@
+# Ignore Python cache
+**/__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# PyCharm
+.idea/
+
+# Log files
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ignore instructor solution
+exercise_solution/
